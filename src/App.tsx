@@ -576,6 +576,15 @@ function App() {
             </div>
           ))}
         </div>
+
+        <a
+          href="https://docs.google.com/forms/d/e/1FAIpQLSe46E0LrDFl_Aq4aIuTd4DCIaj3gWGxyfhmFafjWI8hXxWBEw/viewform?usp=header"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center justify-center bg-gradient-to-r from-purple-600 to-orange-500 text-white px-10 py-4 rounded-full font-semibold text-lg shadow-lg hover:shadow-2xl transform hover:scale-105 transition-all duration-300"
+        >
+          Register Now
+        </a>
       </div>
 
       {/* Right Cards */}
