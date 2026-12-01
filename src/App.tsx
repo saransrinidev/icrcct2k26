@@ -820,7 +820,7 @@ Sri Sairam college of Engineering      </div>
           {
             title: 'Student Coordinators',
             people: [
-              { src: '/images/vijayraman.jpeg', name: 'Vijaya Raman', role: 'Final Year, CSE' },
+              { src: '/images/vijayraman.jpeg', name: 'Vijayaraman', role: 'Final Year, CSE' },
               { src: '/images/prathish.jpeg', name: 'Pradish A', role: 'Third Year, CSE' },
             ],
           },
